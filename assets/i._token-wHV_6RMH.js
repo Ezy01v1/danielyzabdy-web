@@ -1,1 +1,0 @@
-import{n as e,t}from"./index-BHVRamnK.js";import{t as n}from"./invitation-CXf60cIS.js";var r=e();function i(){let e=t.useLoaderData();return(0,r.jsx)(n,{invitation:e})}export{i as component};

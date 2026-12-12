@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-CyMLCdeM.js";import{t as n}from"./invitation-DRZL5-jy.js";var r=e();function i(){let e=t.useLoaderData();return(0,r.jsx)(n,{invitation:e})}export{i as component};

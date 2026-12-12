@@ -1,1 +1,0 @@
-import{r as e}from"./preload-helper-JLvAimpo.js";import{n as t}from"./index-BHVRamnK.js";import{t as n}from"./invitation-CXf60cIS.js";var r=t();function i(){return(0,r.jsx)(n,{invitation:e})}export{i as component};
