@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-CHFE9SV5.js";import{t as n}from"./invitation-NZWa_8ND.js";var r=e();function i(){let e=t.useLoaderData();return(0,r.jsx)(n,{invitation:e})}export{i as component};
