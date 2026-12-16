@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-BH1xPe_v.js";import{t as n}from"./invitation-CTr_vA-i.js";var r=e();function i(){let e=t.useLoaderData();return(0,r.jsx)(n,{invitation:e})}export{i as component};
