@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-DTaO8TnQ.js";import{t as n}from"./invitation-3pNYbxe5.js";var r=e();function i(){let e=t.useLoaderData();return(0,r.jsx)(n,{invitation:e})}export{i as component};
